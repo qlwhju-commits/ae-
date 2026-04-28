@@ -1,0 +1,109 @@
+创建的报告: 
+	2026/4/28	16:11:56
+
+项目名: 无职转生02.aep
+
+将源文件收集到: 
+	D:\Pae和P的插件素材\工程\文字\文字
+
+收集的源文件: 对于所选合成
+
+收集的合成: 
+	用蒙版生成AMARGO.png 合成 2
+	预合成 12
+	预合成 13
+	
+收集的文件数: 2
+
+收集的文件大小: 3.0 MB
+
+收集的源文件: 
+	C:\Users\qlwhj\Desktop\用蒙版生成AMARGO.png
+	C:\Users\qlwhj\Desktop\用蒙版生成AMARGO2.png
+	
+渲染增效工具:
+	经典 3D
+	
+使用的效果: 38
+
+效果:  BCC+Smoke and Fog
+	
+效果: BCC Lens Blur OBS
+	
+效果: CC Burn Film
+	
+效果: CC Jaws
+	
+效果: CC RepeTile
+	
+效果: CC Scale Wipe
+	
+效果: CC Vignette
+	
+效果: CC Wide Time
+	
+效果: Deep Glow
+	
+效果: Keylight (1.2)
+	
+效果: OLM Color Key
+	
+效果: Optical Flares
+	
+效果: Quick Chromatic Aberration 3
+	
+效果: S_DissolveLuma
+	
+效果: Saber
+	
+效果: Trapcode Particular
+	
+效果: uni.VHS
+	
+效果: UnMult
+	
+效果: 保留细节放大
+	
+效果: 变换
+	
+效果: 变形
+	
+效果: 低音和高音
+	
+效果: 动态拼贴
+	
+效果: 高斯模糊
+	
+效果: 光学补偿
+	
+效果: 混响
+	
+效果: 简单阻塞工具
+	
+效果: 卡通
+	
+效果: 亮度键
+	
+效果: 毛边
+	
+效果: 曝光度
+	
+效果: 曲线
+	
+效果: 色调
+	
+效果: 梯度渐变
+	
+效果: 填充
+	
+效果: 投影
+	
+效果: 湍流置换
+	
+效果: 线性颜色键
+	
+
+图层: 文本图层
+	外部依存关系: 
+		字体系列:“Adobe Heiti Std”，字体样式:“R”
+
